@@ -1,0 +1,8 @@
+com.example.kbsender.kb_sender-pngs-0 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\generated\res\pngs\release
+com.example.kbsender.kb_sender-updated_navigation_xml-1 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\generated\updated_navigation_xml\release
+com.example.kbsender.kb_sender-mergeReleaseResources-2 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.example.kbsender.kb_sender-mergeReleaseResources-3 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.example.kbsender.kb_sender-release-4 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.kbsender.kb_sender-release-5 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.kbsender.kb_sender-main-6 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\src\main\res
+com.example.kbsender.kb_sender-release-7 C:\Users\phpon\AndroidStudioProjects\CreateLibKb\kb_sender\src\release\res

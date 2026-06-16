@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example.kbsender",
+    "module": "kb_sender",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kb_sender-1.0.0.aar",
+          "url": "kb_sender-1.0.0.aar",
+          "size": 26012,
+          "sha512": "809090a5b5c3c2cce5f43993eada1dc1ad194083de1e7c98c177d066478a869e8311fa2b3ddb3d9654e16caa8877043e2cbe5338d7acf674b99b82faaae35f87",
+          "sha256": "7f2e12f396ee8f69b724a7d0d7ec95dff8749899e458b5a901a6483b14054007",
+          "sha1": "6a0bc036023cfe6a0d0c3ae58fbe37196658a583",
+          "md5": "437d0cd17bedb4c1a24bf555fc58ecff"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-kotlinx-serialization",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kb_sender-1.0.0.aar",
+          "url": "kb_sender-1.0.0.aar",
+          "size": 26012,
+          "sha512": "809090a5b5c3c2cce5f43993eada1dc1ad194083de1e7c98c177d066478a869e8311fa2b3ddb3d9654e16caa8877043e2cbe5338d7acf674b99b82faaae35f87",
+          "sha256": "7f2e12f396ee8f69b724a7d0d7ec95dff8749899e458b5a901a6483b14054007",
+          "sha1": "6a0bc036023cfe6a0d0c3ae58fbe37196658a583",
+          "md5": "437d0cd17bedb4c1a24bf555fc58ecff"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kb_sender-1.0.0-sources.jar",
+          "url": "kb_sender-1.0.0-sources.jar",
+          "size": 3828,
+          "sha512": "1a488590e80a3f4e68861d70c25ff5313f68541d4f2aad0363f53a67c9f4c9c0cf58a2ab646456e5b52f229a25ce08848d9e517bcef99fc147fde69d44657e89",
+          "sha256": "ec92776d3f0de7be94c91d9395925969ddb44ea2bc90dfd83c6be852a44eafcb",
+          "sha1": "320d05fe01eae86aaf0632cb0ceb1d566ea97978",
+          "md5": "1b2750af7157a1c7d6902ef29f753893"
+        }
+      ]
+    }
+  ]
+}

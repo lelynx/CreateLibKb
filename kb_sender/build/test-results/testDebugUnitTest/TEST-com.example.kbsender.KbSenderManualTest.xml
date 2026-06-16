@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.kbsender.KbSenderManualTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-13T07:17:48.787Z" hostname="DESKTOP-VC8JU7V" time="0.326">
+  <properties/>
+  <testcase name="sendKnowledgeItem_returnsCreatedItemWithId" classname="com.example.kbsender.KbSenderManualTest" time="0.321"/>
+  <system-out><![CDATA[Fiche créée avec succès : id=7, titre="Kotlin — StateFlow vs SharedFlow"
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
